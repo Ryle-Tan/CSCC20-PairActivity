@@ -1,4 +1,3 @@
-// Superclass (Parent)
 class Animal {
     void eat() {
         System.out.println("Animal is eating...");
@@ -9,7 +8,6 @@ class Animal {
     }
 }
 
-// Subclass (Child) - Inherits from Animal
 class Dog extends Animal {
     void bark() {
         System.out.println("Dog is barking!");
@@ -20,11 +18,9 @@ class Dog extends Animal {
     public static void main(String[] args) {
         Dog myDog = new Dog();
 
-        // Inherited methods (from Animal)
         myDog.eat();    
         myDog.sleep();  
 
-        // Child class method
         myDog.bark();   
     }
 }
